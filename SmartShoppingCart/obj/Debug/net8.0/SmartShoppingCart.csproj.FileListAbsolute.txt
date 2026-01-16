@@ -1,0 +1,14 @@
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\bin\Debug\net8.0\SmartShoppingCart.exe
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\bin\Debug\net8.0\SmartShoppingCart.deps.json
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\bin\Debug\net8.0\SmartShoppingCart.runtimeconfig.json
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\bin\Debug\net8.0\SmartShoppingCart.dll
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\bin\Debug\net8.0\SmartShoppingCart.pdb
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.AssemblyInfoInputs.cache
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.AssemblyInfo.cs
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.csproj.CoreCompileInputs.cache
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.dll
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\refint\SmartShoppingCart.dll
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.pdb
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\SmartShoppingCart.genruntimeconfig.cache
+C:\Users\JSL\source\repos\SmartShoppingCart\SmartShoppingCart\obj\Debug\net8.0\ref\SmartShoppingCart.dll
